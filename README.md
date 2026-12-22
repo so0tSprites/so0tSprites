@@ -1,5 +1,5 @@
 ## Hi there 👋
-## I am interested in machine learning (especially related to computer vision), as well as consumer cameras for photography.
+# I am interested in machine learning (especially related to computer vision), as well as consumer cameras for photography.
 
 <!--
 **so0tSprites/so0tSprites** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
