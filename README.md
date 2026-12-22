@@ -1,5 +1,11 @@
 ## Hi there 👋
-# I am interested in machine learning (especially related to computer vision), as well as consumer cameras for photography.
+I am interested in machine learning (especially related to computer vision), as well as consumer cameras for photography.
+Some examples of projects/companies I think are really cool are
+- iNaturalist
+- Adobe Lightroom (specifically the ML denoise feature)
+- Sony
+- Canon
+- Nikon
 
 <!--
 **so0tSprites/so0tSprites** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
