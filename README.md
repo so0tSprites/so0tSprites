@@ -1,4 +1,4 @@
-## Hi there 👋
+## About Me
 I am interested in machine learning (especially related to computer vision), as well as consumer cameras for photography.
 Some examples of projects/companies I think are really cool are
 - iNaturalist
